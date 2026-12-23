@@ -55,11 +55,13 @@
   <circle r="3.6" fill="#22D3EE" filter="url(#dot-glow)">
     <animateMotion dur="1.3s" repeatCount="indefinite" path="M 202 108 L 246 108"/>
   </circle>
-  <circle r="3.6" fill="#A855F7" filter="url(#dot-glow)">
+  <circle r="3.6" fill="#A855F7" opacity="0" filter="url(#dot-glow)">
     <animateMotion dur="1.3s" begin="0.4s" repeatCount="indefinite" path="M 424 108 L 468 108"/>
+    <set attributeName="opacity" to="1" begin="0.4s"/>
   </circle>
-  <circle r="3.6" fill="#F43F5E" filter="url(#dot-glow)">
+  <circle r="3.6" fill="#F43F5E" opacity="0" filter="url(#dot-glow)">
     <animateMotion dur="1.3s" begin="0.8s" repeatCount="indefinite" path="M 646 108 L 690 108"/>
+    <set attributeName="opacity" to="1" begin="0.8s"/>
   </circle>
 
   <!-- Node 01 -->
@@ -107,10 +109,11 @@
   <circle r="3" fill="#10B981" filter="url(#dot-glow)">
     <animateMotion dur="4.2s" repeatCount="indefinite" path="M 783 154 L 783 184 L 113 184 L 113 154"/>
   </circle>
-  <circle r="2.6" fill="#22D3EE" filter="url(#dot-glow)">
+  <circle r="2.6" fill="#22D3EE" opacity="0" filter="url(#dot-glow)">
     <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite" path="M 783 154 L 783 184 L 113 184 L 113 154"/>
+    <set attributeName="opacity" to="1" begin="2.1s"/>
   </circle>
 
-  <rect x="206" y="170" width="488" height="28" rx="14" fill="#091020" stroke="#1E293B" stroke-width="1"/>
+  <rect x="168" y="170" width="564" height="28" rx="14" fill="#091020" stroke="#1E293B" stroke-width="1"/>
   <text x="450" y="188" text-anchor="middle" fill="#94A3B8" font-size="10.5" letter-spacing="0.8" class="mono">OBSERVABILITY BUS · PostgreSQL · Redis · Prometheus · Grafana · Audit Trail</text>
 </svg>

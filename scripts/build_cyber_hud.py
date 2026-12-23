@@ -674,11 +674,13 @@ def build_pipeline_svg(mode: str) -> str:
   <circle r="3.6" fill="{t["cyan"]}"{glow_filter}>
     <animateMotion dur="1.3s" repeatCount="indefinite" path="M 202 108 L 246 108"/>
   </circle>
-  <circle r="3.6" fill="{t["violet"]}"{glow_filter}>
+  <circle r="3.6" fill="{t["violet"]}" opacity="0"{glow_filter}>
     <animateMotion dur="1.3s" begin="0.4s" repeatCount="indefinite" path="M 424 108 L 468 108"/>
+    <set attributeName="opacity" to="1" begin="0.4s"/>
   </circle>
-  <circle r="3.6" fill="{t["rose"]}"{glow_filter}>
+  <circle r="3.6" fill="{t["rose"]}" opacity="0"{glow_filter}>
     <animateMotion dur="1.3s" begin="0.8s" repeatCount="indefinite" path="M 646 108 L 690 108"/>
+    <set attributeName="opacity" to="1" begin="0.8s"/>
   </circle>
 
   <!-- Node 01 -->
@@ -726,11 +728,12 @@ def build_pipeline_svg(mode: str) -> str:
   <circle r="3" fill="{t["emerald"]}"{glow_filter}>
     <animateMotion dur="4.2s" repeatCount="indefinite" path="M 783 154 L 783 184 L 113 184 L 113 154"/>
   </circle>
-  <circle r="2.6" fill="{t["cyan"]}"{glow_filter}>
+  <circle r="2.6" fill="{t["cyan"]}" opacity="0"{glow_filter}>
     <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite" path="M 783 154 L 783 184 L 113 184 L 113 154"/>
+    <set attributeName="opacity" to="1" begin="2.1s"/>
   </circle>
 
-  <rect x="206" y="170" width="488" height="28" rx="14" fill="{t["bus_bg"]}" stroke="{t["border"]}" stroke-width="1"/>
+  <rect x="168" y="170" width="564" height="28" rx="14" fill="{t["bus_bg"]}" stroke="{t["border"]}" stroke-width="1"/>
   <text x="450" y="188" text-anchor="middle" fill="{t["text_muted"]}" font-size="10.5" letter-spacing="0.8" class="mono">OBSERVABILITY BUS · PostgreSQL · Redis · Prometheus · Grafana · Audit Trail</text>
 </svg>
 '''
@@ -807,7 +810,7 @@ def build_project_card_svg(project: dict[str, Any], idx: int, live_stars: int | 
       0%, 100% {{ opacity: 1; }}
       50% {{ opacity: 0.35; }}
     }}
-    .sheen {{ animation: sweep{idx} 6.4s {delay} ease-in-out infinite; }}
+    .sheen {{ transform: translateX(-160px); animation: sweep{idx} 6.4s {delay} ease-in-out infinite; }}
     .sdot {{ animation: blink{idx} 2.2s {delay} ease-in-out infinite; }}
   </style>
 

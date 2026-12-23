@@ -25,7 +25,7 @@
       0%, 100% { opacity: 1; }
       50% { opacity: 0.35; }
     }
-    .sheen { animation: sweep3 6.4s 2.7s ease-in-out infinite; }
+    .sheen { transform: translateX(-160px); animation: sweep3 6.4s 2.7s ease-in-out infinite; }
     .sdot { animation: blink3 2.2s 2.7s ease-in-out infinite; }
   </style>
 

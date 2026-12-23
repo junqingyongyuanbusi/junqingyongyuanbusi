@@ -216,7 +216,7 @@
       <rect x="0" y="0" width="132" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
       <line x1="12" y1="0" x2="54" y2="0" stroke="#0284C7" stroke-width="2.2"/>
       <text x="14" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">CONTRIB / 1Y</text>
-      <text x="14" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">226</text>
+      <text x="14" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">227</text>
       <text x="64" y="40" fill="#0284C7" font-size="10" font-weight="600" class="hud-mono">EVENTS</text>
 
       <rect x="144" y="0" width="132" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
