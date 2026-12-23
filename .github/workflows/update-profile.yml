@@ -1,0 +1,87 @@
+name: Update Profile Visuals
+
+on:
+  schedule:
+    # Runs daily at 02:00 Asia/Shanghai (18:00 UTC)
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    name: Generate Profile SVGs
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Contribution Snake (Light & Dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/snake/github-snake-light.svg
+            assets/snake/github-snake-dark.svg?palette=github-dark
+
+      - name: Generate Profile Summary Cards (Dark - Tokyo Night)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Shanghai
+          THEME: tokyonight
+          ANIMATION: load
+          NAME: "Junqing (珺清)"
+          AUTO_PUSH: false
+
+      - name: Stage Dark Summary Cards
+        run: |
+          mkdir -p assets/cards/dark
+          cp -f profile-summary-card-output/tokyonight/*.svg assets/cards/dark/
+
+      - name: Generate Profile Summary Cards (Light - GitHub)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Shanghai
+          THEME: github
+          ANIMATION: load
+          NAME: "Junqing (珺清)"
+          AUTO_PUSH: false
+
+      - name: Stage Light Summary Cards & Cleanup
+        run: |
+          mkdir -p assets/cards/light
+          cp -f profile-summary-card-output/github/*.svg assets/cards/light/
+          rm -rf profile-summary-card-output
+
+      - name: Generate 3D Contribution Graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Stage 3D Contribution SVGs & Cleanup
+        run: |
+          mkdir -p assets/contrib-3d
+          cp -f profile-3d-contrib/profile-night-rainbow.svg assets/contrib-3d/
+          cp -f profile-3d-contrib/profile-green-animate.svg assets/contrib-3d/
+          rm -rf profile-3d-contrib
+
+      - name: Commit & Push Generated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile visual metrics"
+            git push
+          else
+            echo "No changes to commit."
+          fi
