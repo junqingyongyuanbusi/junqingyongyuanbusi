@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="438" height="148" viewBox="0 0 438 148" fill="none">
   <defs>
-    <linearGradient id="card-bg-4" x1="0" y1="0" x2="438" y2="148" gradientUnits="userSpaceOnUse">
+    <linearGradient id="card-bg-4-dark" x1="0" y1="0" x2="438" y2="148" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#091020"/>
       <stop offset="100%" stop-color="#0E172A"/>
     </linearGradient>
-    <linearGradient id="sheen-4" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="sheen-4-dark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
       <stop offset="50%" stop-color="#10B981" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="card-clip-4">
+    <clipPath id="card-clip-4-dark">
       <rect x="1.5" y="1.5" width="435" height="145" rx="13"/>
     </clipPath>
   </defs>
@@ -29,14 +29,11 @@
     .sdot { animation: blink4 2.2s 3.6s ease-in-out infinite; }
   </style>
 
-  <g clip-path="url(#card-clip-4)">
-    <rect x="1.5" y="1.5" width="435" height="145" rx="13" fill="url(#card-bg-4)"/>
-    <!-- Top Glowing Accent Rail -->
+  <g clip-path="url(#card-clip-4-dark)">
+    <rect x="1.5" y="1.5" width="435" height="145" rx="13" fill="url(#card-bg-4-dark)"/>
     <rect x="0" y="0" width="438" height="3.5" fill="#10B981"/>
-    <!-- Animated Laser Sheen -->
-    <polygon class="sheen" points="0,0 74,0 38,148 -36,148" fill="url(#sheen-4)"/>
+    <polygon class="sheen" points="0,0 74,0 38,148 -36,148" fill="url(#sheen-4-dark)"/>
 
-    <!-- Top Row: Status Dot + Repo Title + Language Badge -->
     <circle class="sdot" cx="22" cy="28" r="4" fill="#10B981"/>
     <text x="34" y="33" fill="#F8FAFC" font-size="14.5" font-weight="700" class="mono">cfip-xboard-sync</text>
 
@@ -46,17 +43,14 @@
 
     <line x1="18" y1="47" x2="420" y2="47" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- Description (2 crisp lines) -->
     <text x="18" y="70" fill="#CBD5E1" font-size="12" class="sans">Automated Cloudflare edge IP benchmarking, gray-cloud</text>
     <text x="18" y="90" fill="#94A3B8" font-size="12" class="sans">DNS maintenance &amp; Xboard node synchronization.</text>
 
-    <!-- Bottom Tech Stack Pills -->
     <rect x="18" y="109" width="59" height="22" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><text x="47.5" y="123.5" text-anchor="middle" fill="#94A3B8" font-size="10" class="mono">Python</text>
   <rect x="84" y="109" width="88" height="22" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><text x="128.0" y="123.5" text-anchor="middle" fill="#94A3B8" font-size="10" class="mono">Cloudflare</text>
   <rect x="179" y="109" width="46" height="22" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><text x="202.0" y="123.5" text-anchor="middle" fill="#94A3B8" font-size="10" class="mono">DNS</text>
   <rect x="232" y="109" width="88" height="22" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><text x="276.0" y="123.5" text-anchor="middle" fill="#94A3B8" font-size="10" class="mono">Automation</text>
 
-    <!-- Open Indicator -->
     <text x="420" y="124" text-anchor="end" fill="#10B981" font-size="10.5" font-weight="700" letter-spacing="0.6" class="mono">OPEN ↗</text>
   </g>
 

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" fill="none">
+  <defs>
+    <linearGradient id="pipe-bg-light" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="flow-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="35%" stop-color="#7C3AED"/>
+      <stop offset="70%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="dot-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace; }
+    .sans { font-family: 'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .pdot { animation: pulse 2s ease-in-out infinite; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="897" height="221" rx="14" fill="url(#pipe-bg-light)" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <g fill="#94A3B8" opacity="0.28">
+    <circle cx="40" cy="48" r="1"/><circle cx="120" cy="48" r="1"/><circle cx="200" cy="48" r="1"/><circle cx="280" cy="48" r="1"/>
+    <circle cx="360" cy="48" r="1"/><circle cx="440" cy="48" r="1"/><circle cx="520" cy="48" r="1"/><circle cx="600" cy="48" r="1"/>
+    <circle cx="680" cy="48" r="1"/><circle cx="760" cy="48" r="1"/><circle cx="840" cy="48" r="1"/>
+  </g>
+
+  <!-- Header -->
+  <text x="24" y="29" fill="#475569" font-size="11" font-weight="600" letter-spacing="1.4" class="mono">ARCHITECTURE_MESH // AUTONOMOUS PRODUCTION PIPELINE</text>
+  <rect x="774" y="14" width="102" height="22" rx="11" fill="#F1F5F9" stroke="#0284C7" stroke-opacity="0.48" stroke-width="1"/>
+  <circle class="pdot" cx="788" cy="25" r="3.5" fill="#0284C7"/>
+  <text x="798" y="29" fill="#0369A1" font-size="10" font-weight="700" letter-spacing="1" class="mono">LIVE FLOW</text>
+  <line x1="24" y1="43" x2="876" y2="43" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Horizontal Conduit Tracks -->
+  <line x1="202" y1="108" x2="246" y2="108" stroke="#0284C7" stroke-opacity="0.40" stroke-width="2"/>
+  <line x1="424" y1="108" x2="468" y2="108" stroke="#7C3AED" stroke-opacity="0.40" stroke-width="2"/>
+  <line x1="646" y1="108" x2="690" y2="108" stroke="#E11D48" stroke-opacity="0.40" stroke-width="2"/>
+
+  <!-- Arrow Chevrons -->
+  <path d="M 239 103 L 245 108 L 239 113" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 461 103 L 467 108 L 461 113" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 683 103 L 689 108 L 683 113" stroke="#E11D48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Animated Data Pulses -->
+  <circle r="3.6" fill="#0284C7">
+    <animateMotion dur="1.3s" repeatCount="indefinite" path="M 202 108 L 246 108"/>
+  </circle>
+  <circle r="3.6" fill="#7C3AED">
+    <animateMotion dur="1.3s" begin="0.4s" repeatCount="indefinite" path="M 424 108 L 468 108"/>
+  </circle>
+  <circle r="3.6" fill="#E11D48">
+    <animateMotion dur="1.3s" begin="0.8s" repeatCount="indefinite" path="M 646 108 L 690 108"/>
+  </circle>
+
+  <!-- Node 01 -->
+  <g transform="translate(24, 62)">
+    <rect width="178" height="92" rx="11" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="0" y="0" width="178" height="4" rx="2" fill="#0284C7"/>
+    <text x="14" y="24" fill="#0284C7" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">01 // INGEST</text>
+    <text x="14" y="45" fill="#0F172A" font-size="13.5" font-weight="700" class="sans">Signal &amp; Intel</text>
+    <text x="14" y="65" fill="#475569" font-size="10.5" class="mono">Notion · RSS · Web</text>
+    <text x="14" y="80" fill="#64748B" font-size="10" class="mono">MTProto · Crawl4AI</text>
+  </g>
+
+  <!-- Node 02 -->
+  <g transform="translate(246, 62)">
+    <rect width="178" height="92" rx="11" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="0" y="0" width="178" height="4" rx="2" fill="#7C3AED"/>
+    <text x="14" y="24" fill="#6D28D9" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">02 // ORCHESTRATE</text>
+    <text x="14" y="45" fill="#0F172A" font-size="13.5" font-weight="700" class="sans">AI Agent Core</text>
+    <text x="14" y="65" fill="#475569" font-size="10.5" class="mono">LLM · Structured JSON</text>
+    <text x="14" y="80" fill="#64748B" font-size="10" class="mono">LangGraph · pgvector</text>
+  </g>
+
+  <!-- Node 03 -->
+  <g transform="translate(468, 62)">
+    <rect width="178" height="92" rx="11" fill="#FFFFFF" stroke="#E11D48" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="0" y="0" width="178" height="4" rx="2" fill="#E11D48"/>
+    <text x="14" y="24" fill="#BE123C" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">03 // DISPATCH</text>
+    <text x="14" y="45" fill="#0F172A" font-size="13.5" font-weight="700" class="sans">Automation Mesh</text>
+    <text x="14" y="65" fill="#475569" font-size="10.5" class="mono">TG · X · Meta · n8n</text>
+    <text x="14" y="80" fill="#64748B" font-size="10" class="mono">Outbox · Human Gate</text>
+  </g>
+
+  <!-- Node 04 -->
+  <g transform="translate(690, 62)">
+    <rect width="186" height="92" rx="11" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.42" stroke-width="1.2"/>
+    <rect x="0" y="0" width="186" height="4" rx="2" fill="#059669"/>
+    <text x="14" y="24" fill="#047857" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">04 // INFRA OPS</text>
+    <text x="14" y="45" fill="#0F172A" font-size="13.5" font-weight="700" class="sans">Cloud Runtime</text>
+    <text x="14" y="65" fill="#475569" font-size="10.5" class="mono">FastAPI · Next.js · Go</text>
+    <text x="14" y="80" fill="#64748B" font-size="10" class="mono">K8s · Docker · Redis</text>
+  </g>
+
+  <!-- Return Telemetry Bus -->
+  <path d="M 783 154 L 783 184 L 113 184 L 113 154" stroke="url(#flow-grad-light)" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+  <circle r="3" fill="#059669">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 783 154 L 783 184 L 113 184 L 113 154"/>
+  </circle>
+  <circle r="2.6" fill="#0284C7">
+    <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite" path="M 783 154 L 783 184 L 113 184 L 113 154"/>
+  </circle>
+
+  <rect x="206" y="170" width="488" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="450" y="188" text-anchor="middle" fill="#475569" font-size="10.5" letter-spacing="0.8" class="mono">OBSERVABILITY BUS · PostgreSQL · Redis · Prometheus · Grafana · Audit Trail</text>
+</svg>

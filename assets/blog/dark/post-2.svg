@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" fill="none">
   <defs>
-    <linearGradient id="blog-bg-1" x1="0" y1="0" x2="900" y2="84" gradientUnits="userSpaceOnUse">
+    <linearGradient id="blog-bg-1-dark" x1="0" y1="0" x2="900" y2="84" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#080E1C"/>
       <stop offset="100%" stop-color="#0D1629"/>
     </linearGradient>
@@ -12,20 +12,17 @@
     .bdot { animation: bpulse1 2.4s 0.5s ease-in-out infinite; }
   </style>
 
-  <rect x="1.5" y="1.5" width="897" height="81" rx="12" fill="url(#blog-bg-1)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="897" height="81" rx="12" fill="url(#blog-bg-1-dark)" stroke="#1E293B" stroke-width="1.2"/>
   <rect x="1.5" y="14" width="3.5" height="56" rx="1.8" fill="#A855F7"/>
 
-  <!-- Left Transmission Timestamp Block -->
   <rect x="18" y="16" width="112" height="52" rx="9" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
   <circle class="bdot" cx="31" cy="31" r="3.2" fill="#A855F7"/>
   <text x="41" y="35" fill="#A855F7" font-size="11" font-weight="700" letter-spacing="1" class="mono">TX_02</text>
   <text x="28" y="56" fill="#94A3B8" font-size="11" class="mono">2026-11-13</text>
 
-  <!-- Center Title & Summary -->
   <text x="148" y="36" fill="#F8FAFC" font-size="15" font-weight="700" class="sans">这周值得看看的 12 个开源项目：从编码代理到本地推理</text>
   <text x="148" y="60" fill="#94A3B8" font-size="12" class="sans">从编码代理、多人协作和本地优先这三个方向，挑出 12 个最近值得打开 README…</text>
 
-  <!-- Right Action Pill -->
   <rect x="794" y="27" width="86" height="30" rx="8" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1"/>
   <text x="837" y="46" text-anchor="middle" fill="#A855F7" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">READ ↗</text>
 </svg>

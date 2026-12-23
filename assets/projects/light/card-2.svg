@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="148" viewBox="0 0 438 148" fill="none">
+  <defs>
+    <linearGradient id="card-bg-1-light" x1="0" y1="0" x2="438" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="sheen-1-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip-1-light">
+      <rect x="1.5" y="1.5" width="435" height="145" rx="13"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace; }
+    .sans { font-family: 'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    @keyframes sweep1 {
+      0%, 72% { transform: translateX(-160px); }
+      100% { transform: translateX(540px); }
+    }
+    @keyframes blink1 {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .sheen { animation: sweep1 6.4s 0.9s ease-in-out infinite; }
+    .sdot { animation: blink1 2.2s 0.9s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#card-clip-1-light)">
+    <rect x="1.5" y="1.5" width="435" height="145" rx="13" fill="url(#card-bg-1-light)"/>
+    <rect x="0" y="0" width="438" height="3.5" fill="#7C3AED"/>
+    <polygon class="sheen" points="0,0 74,0 38,148 -36,148" fill="url(#sheen-1-light)"/>
+
+    <circle class="sdot" cx="22" cy="28" r="4" fill="#7C3AED"/>
+    <text x="34" y="33" fill="#0F172A" font-size="14.5" font-weight="700" class="mono">social-autopub</text>
+
+    <rect x="314" y="16" width="108" height="22" rx="11" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="326" cy="27" r="3.5" fill="#3178C6"/>
+    <text x="336" y="31" fill="#334155" font-size="10" font-weight="600" class="mono">TypeScript</text>
+
+    <line x1="18" y1="47" x2="420" y2="47" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="18" y="70" fill="#334155" font-size="12" class="sans">Notion-driven multilingual social content generation,</text>
+    <text x="18" y="90" fill="#475569" font-size="12" class="sans">human-in-the-loop review workbench &amp; auto publishing.</text>
+
+    <rect x="18" y="109" width="88" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="62.0" y="123.5" text-anchor="middle" fill="#475569" font-size="10" class="mono">TypeScript</text>
+  <rect x="113" y="109" width="66" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="146.0" y="123.5" text-anchor="middle" fill="#475569" font-size="10" class="mono">Next.js</text>
+  <rect x="186" y="109" width="59" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="215.5" y="123.5" text-anchor="middle" fill="#475569" font-size="10" class="mono">NestJS</text>
+  <rect x="252" y="109" width="59" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="281.5" y="123.5" text-anchor="middle" fill="#475569" font-size="10" class="mono">BullMQ</text>
+
+    <text x="420" y="124" text-anchor="end" fill="#7C3AED" font-size="10.5" font-weight="700" letter-spacing="0.6" class="mono">OPEN ↗</text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="435" height="145" rx="13" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>

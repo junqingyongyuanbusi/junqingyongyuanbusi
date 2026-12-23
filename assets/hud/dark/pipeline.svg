@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" fill="none">
   <defs>
-    <linearGradient id="pipe-bg" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pipe-bg-dark" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#070C18"/>
       <stop offset="100%" stop-color="#0B1325"/>
     </linearGradient>
-    <linearGradient id="flow-grad" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="flow-grad-dark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22D3EE"/>
       <stop offset="35%" stop-color="#A855F7"/>
       <stop offset="70%" stop-color="#F43F5E"/>
       <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
     <filter id="dot-glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -26,9 +26,8 @@
     .pdot { animation: pulse 2s ease-in-out infinite; }
   </style>
 
-  <rect x="1.5" y="1.5" width="897" height="221" rx="14" fill="url(#pipe-bg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="897" height="221" rx="14" fill="url(#pipe-bg-dark)" stroke="#1E293B" stroke-width="1.2"/>
 
-  <!-- Subtle Dot Matrix Texture -->
   <g fill="#334155" opacity="0.28">
     <circle cx="40" cy="48" r="1"/><circle cx="120" cy="48" r="1"/><circle cx="200" cy="48" r="1"/><circle cx="280" cy="48" r="1"/>
     <circle cx="360" cy="48" r="1"/><circle cx="440" cy="48" r="1"/><circle cx="520" cy="48" r="1"/><circle cx="600" cy="48" r="1"/>
@@ -37,22 +36,22 @@
 
   <!-- Header -->
   <text x="24" y="29" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="1.4" class="mono">ARCHITECTURE_MESH // AUTONOMOUS PRODUCTION PIPELINE</text>
-  <rect x="774" y="14" width="102" height="22" rx="11" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="774" y="14" width="102" height="22" rx="11" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="1"/>
   <circle class="pdot" cx="788" cy="25" r="3.5" fill="#22D3EE" filter="url(#dot-glow)"/>
   <text x="798" y="29" fill="#67E8F9" font-size="10" font-weight="700" letter-spacing="1" class="mono">LIVE FLOW</text>
   <line x1="24" y1="43" x2="876" y2="43" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Horizontal Conduit Tracks between 4 Nodes -->
-  <line x1="202" y1="108" x2="246" y2="108" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2"/>
-  <line x1="424" y1="108" x2="468" y2="108" stroke="#A855F7" stroke-opacity="0.35" stroke-width="2"/>
-  <line x1="646" y1="108" x2="690" y2="108" stroke="#F43F5E" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Horizontal Conduit Tracks -->
+  <line x1="202" y1="108" x2="246" y2="108" stroke="#22D3EE" stroke-opacity="0.40" stroke-width="2"/>
+  <line x1="424" y1="108" x2="468" y2="108" stroke="#A855F7" stroke-opacity="0.40" stroke-width="2"/>
+  <line x1="646" y1="108" x2="690" y2="108" stroke="#F43F5E" stroke-opacity="0.40" stroke-width="2"/>
 
   <!-- Arrow Chevrons -->
   <path d="M 239 103 L 245 108 L 239 113" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M 461 103 L 467 108 L 461 113" stroke="#A855F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M 683 103 L 689 108 L 683 113" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <!-- Animated Neon Data Pulses (Forward) -->
+  <!-- Animated Data Pulses -->
   <circle r="3.6" fill="#22D3EE" filter="url(#dot-glow)">
     <animateMotion dur="1.3s" repeatCount="indefinite" path="M 202 108 L 246 108"/>
   </circle>
@@ -63,9 +62,9 @@
     <animateMotion dur="1.3s" begin="0.8s" repeatCount="indefinite" path="M 646 108 L 690 108"/>
   </circle>
 
-  <!-- Node 01: INGEST & INTEL -->
+  <!-- Node 01 -->
   <g transform="translate(24, 62)">
-    <rect width="178" height="92" rx="11" fill="#0D1628" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="1.2"/>
+    <rect width="178" height="92" rx="11" fill="#0D1628" stroke="#22D3EE" stroke-opacity="0.50" stroke-width="1.2"/>
     <rect x="0" y="0" width="178" height="4" rx="2" fill="#22D3EE"/>
     <text x="14" y="24" fill="#22D3EE" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">01 // INGEST</text>
     <text x="14" y="45" fill="#F8FAFC" font-size="13.5" font-weight="700" class="sans">Signal &amp; Intel</text>
@@ -73,9 +72,9 @@
     <text x="14" y="80" fill="#64748B" font-size="10" class="mono">MTProto · Crawl4AI</text>
   </g>
 
-  <!-- Node 02: AI AGENT CORE -->
+  <!-- Node 02 -->
   <g transform="translate(246, 62)">
-    <rect width="178" height="92" rx="11" fill="#0D1628" stroke="#A855F7" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect width="178" height="92" rx="11" fill="#0D1628" stroke="#A855F7" stroke-opacity="0.50" stroke-width="1.2"/>
     <rect x="0" y="0" width="178" height="4" rx="2" fill="#A855F7"/>
     <text x="14" y="24" fill="#C084FC" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">02 // ORCHESTRATE</text>
     <text x="14" y="45" fill="#F8FAFC" font-size="13.5" font-weight="700" class="sans">AI Agent Core</text>
@@ -83,7 +82,7 @@
     <text x="14" y="80" fill="#64748B" font-size="10" class="mono">LangGraph · pgvector</text>
   </g>
 
-  <!-- Node 03: AUTOMATION MESH -->
+  <!-- Node 03 -->
   <g transform="translate(468, 62)">
     <rect width="178" height="92" rx="11" fill="#0D1628" stroke="#F43F5E" stroke-opacity="0.50" stroke-width="1.2"/>
     <rect x="0" y="0" width="178" height="4" rx="2" fill="#F43F5E"/>
@@ -93,7 +92,7 @@
     <text x="14" y="80" fill="#64748B" font-size="10" class="mono">Outbox · Human Gate</text>
   </g>
 
-  <!-- Node 04: CLOUD RUNTIME -->
+  <!-- Node 04 -->
   <g transform="translate(690, 62)">
     <rect width="186" height="92" rx="11" fill="#0D1628" stroke="#10B981" stroke-opacity="0.50" stroke-width="1.2"/>
     <rect x="0" y="0" width="186" height="4" rx="2" fill="#10B981"/>
@@ -103,8 +102,8 @@
     <text x="14" y="80" fill="#64748B" font-size="10" class="mono">K8s · Docker · Redis</text>
   </g>
 
-  <!-- Bottom Return Telemetry & Audit Bus -->
-  <path d="M 783 154 L 783 184 L 113 184 L 113 154" stroke="url(#flow-grad)" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+  <!-- Return Telemetry Bus -->
+  <path d="M 783 154 L 783 184 L 113 184 L 113 154" stroke="url(#flow-grad-dark)" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
   <circle r="3" fill="#10B981" filter="url(#dot-glow)">
     <animateMotion dur="4.2s" repeatCount="indefinite" path="M 783 154 L 783 184 L 113 184 L 113 154"/>
   </circle>

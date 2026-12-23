@@ -1,55 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" fill="none">
   <defs>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="310" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg-grad-dark" x1="0" y1="0" x2="900" y2="310" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#060A15"/>
       <stop offset="52%" stop-color="#0A1022"/>
       <stop offset="100%" stop-color="#07131E"/>
     </linearGradient>
-    <radialGradient id="glow-indigo" cx="20%" cy="28%" r="50%">
+    <radialGradient id="glow-indigo-dark" cx="20%" cy="28%" r="50%">
       <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-cyan" cx="84%" cy="54%" r="42%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    <radialGradient id="glow-cyan-dark" cx="84%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="title-grad" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="title-grad-dark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#F8FAFC"/>
       <stop offset="55%" stop-color="#E0F2FE"/>
       <stop offset="100%" stop-color="#67E8F9"/>
     </linearGradient>
-    <linearGradient id="scan-beam" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="scan-beam-dark" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
       <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="radar-sweep" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
+    <linearGradient id="radar-sweep-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.52"/>
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="grid-fade" x1="0" y1="175" x2="0" y2="310" gradientUnits="userSpaceOnUse">
+    <linearGradient id="grid-fade-dark" x1="0" y1="175" x2="0" y2="310" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#060A15" stop-opacity="1"/>
-      <stop offset="35%" stop-color="#060A15" stop-opacity="0.25"/>
+      <stop offset="38%" stop-color="#060A15" stop-opacity="0.25"/>
       <stop offset="100%" stop-color="#060A15" stop-opacity="0"/>
     </linearGradient>
     <filter id="neon-cyan" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <filter id="neon-soft" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <clipPath id="frame-clip">
+    <clipPath id="frame-clip-dark">
       <rect x="2" y="2" width="896" height="306" rx="16"/>
     </clipPath>
-    <clipPath id="grid-clip">
+    <clipPath id="grid-clip-dark">
       <rect x="2" y="180" width="896" height="128" rx="14"/>
     </clipPath>
   </defs>
@@ -68,30 +68,21 @@
     }
     @keyframes glitchCyan {
       0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
-      89% { transform: translate(-3px, -1px); opacity: 0.78; }
-      91% { transform: translate(2px, 1px); opacity: 0.45; }
-      93% { transform: translate(-2px, 0); opacity: 0.85; }
+      89% { transform: translate(-3px, -1px); opacity: 0.65; }
+      91% { transform: translate(2px, 1px); opacity: 0.40; }
+      93% { transform: translate(-2px, 0); opacity: 0.72; }
       95% { transform: translate(0, 0); opacity: 0; }
     }
     @keyframes glitchRose {
       0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
-      90% { transform: translate(3px, 1px); opacity: 0.72; }
-      92% { transform: translate(-2px, -1px); opacity: 0.45; }
-      94% { transform: translate(2px, 0); opacity: 0.75; }
+      90% { transform: translate(3px, 1px); opacity: 0.60; }
+      92% { transform: translate(-2px, -1px); opacity: 0.38; }
+      94% { transform: translate(2px, 0); opacity: 0.65; }
       96% { transform: translate(0, 0); opacity: 0; }
     }
-    @keyframes spinCW {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes spinCCW {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
-    @keyframes scanMove {
-      0% { transform: translateY(-40px); }
-      100% { transform: translateY(340px); }
-    }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes scanMove { 0% { transform: translateY(-40px); } 100% { transform: translateY(340px); } }
     @keyframes eqBar1 { 0%,100% { height: 4px; y: 24px; } 50% { height: 12px; y: 16px; } }
     @keyframes eqBar2 { 0%,100% { height: 11px; y: 17px; } 50% { height: 5px; y: 23px; } }
     @keyframes eqBar3 { 0%,100% { height: 6px; y: 22px; } 50% { height: 13px; y: 15px; } }
@@ -111,14 +102,13 @@
     .eq4 { animation: eqBar4 0.95s ease-in-out infinite; }
   </style>
 
-  <!-- Main Canvas -->
-  <g clip-path="url(#frame-clip)">
-    <rect x="2" y="2" width="896" height="306" rx="16" fill="url(#bg-grad)"/>
-    <rect x="2" y="2" width="896" height="306" rx="16" fill="url(#glow-indigo)"/>
-    <rect x="2" y="2" width="896" height="306" rx="16" fill="url(#glow-cyan)"/>
+  <g clip-path="url(#frame-clip-dark)">
+    <rect x="2" y="2" width="896" height="306" rx="16" fill="url(#bg-grad-dark)"/>
+    <rect x="2" y="2" width="896" height="306" rx="16" fill="url(#glow-indigo-dark)"/>
+    <rect x="2" y="2" width="896" height="306" rx="16" fill="url(#glow-cyan-dark)"/>
 
     <!-- Perspective Cyber Floor Grid -->
-    <g clip-path="url(#grid-clip)">
+    <g clip-path="url(#grid-clip-dark)">
       <line x1="450" y1="135" x2="-180" y2="310" stroke="#22D3EE" stroke-opacity="0.11" stroke-width="1" />
     <line x1="450" y1="135" x2="-90" y2="310" stroke="#22D3EE" stroke-opacity="0.11" stroke-width="1" />
     <line x1="450" y1="135" x2="0" y2="310" stroke="#22D3EE" stroke-opacity="0.11" stroke-width="1" />
@@ -139,17 +129,16 @@
     <line x1="0" y1="228" x2="900" y2="228" stroke="#22D3EE" stroke-opacity="0.10" stroke-width="1" />
     <line x1="0" y1="255" x2="900" y2="255" stroke="#22D3EE" stroke-opacity="0.10" stroke-width="1" />
     <line x1="0" y1="286" x2="900" y2="286" stroke="#22D3EE" stroke-opacity="0.10" stroke-width="1" />
-      <!-- Moving horizontal cyber wave line -->
-      <line x1="0" y1="184" x2="900" y2="184" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.45">
+      <line x1="0" y1="184" x2="900" y2="184" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.40">
         <animate attributeName="y1" values="184;310" dur="3.4s" repeatCount="indefinite"/>
         <animate attributeName="y2" values="184;310" dur="3.4s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-opacity" values="0.05;0.42;0.08" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.06;0.40;0.08" dur="3.4s" repeatCount="indefinite"/>
       </line>
-      <rect x="0" y="175" width="900" height="70" fill="url(#grid-fade)"/>
+      <rect x="0" y="175" width="900" height="70" fill="url(#grid-fade-dark)"/>
     </g>
 
     <!-- Subtle Vertical Scan Beam -->
-    <rect class="scanline" x="0" y="0" width="900" height="34" fill="url(#scan-beam)"/>
+    <rect class="scanline" x="0" y="0" width="900" height="34" fill="url(#scan-beam-dark)"/>
 
     <!-- Top Telemetry Bar -->
     <line x1="28" y1="42" x2="872" y2="42" stroke="#1E293B" stroke-width="1"/>
@@ -170,13 +159,13 @@
     </g>
 
     <!-- Left Main Identity & Glitch Title -->
-    <text x="36" y="76" fill="#38BDF8" font-size="11.5" font-weight="600" letter-spacing="2.4" class="hud-mono">OPERATOR // @JUNQINGYONGYUANBUSI</text>
+    <text x="36" y="76" fill="#38BDF8" font-size="11.5" font-weight="700" letter-spacing="2.4" class="hud-mono">OPERATOR // @JUNQINGYONGYUANBUSI</text>
 
     <!-- Chromatic Glitch Ghost Layers -->
     <text x="36" y="132" fill="#22D3EE" font-size="54" font-weight="800" letter-spacing="4" class="hud-sans glitch-c">JUNQING</text>
     <text x="36" y="132" fill="#F43F5E" font-size="54" font-weight="800" letter-spacing="4" class="hud-sans glitch-r">JUNQING</text>
     <!-- Primary Crisp Title -->
-    <text x="36" y="132" fill="url(#title-grad)" font-size="54" font-weight="800" letter-spacing="4" class="hud-sans" filter="url(#neon-soft)">JUNQING</text>
+    <text x="36" y="132" fill="url(#title-grad-dark)" font-size="54" font-weight="800" letter-spacing="4" class="hud-sans" filter="url(#neon-soft)">JUNQING</text>
 
     <!-- Chinese Callsign Pill -->
     <rect x="336" y="96" width="66" height="28" rx="7" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
@@ -186,33 +175,28 @@
     <text x="36" y="162" fill="#CBD5E1" font-size="14" font-weight="600" letter-spacing="1.4" class="hud-mono">AI AUTOMATION ENGINEER  ·  FULL-STACK BUILDER  ·  CLOUD-NATIVE OPS</text>
 
     <!-- Terminal Motto Prompt -->
-    <rect x="36" y="178" width="562" height="32" rx="8" fill="#0B1222" fill-opacity="0.88" stroke="#1E293B" stroke-width="1"/>
+    <rect x="36" y="178" width="562" height="32" rx="8" fill="#0B1222" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
     <text x="48" y="198" fill="#22D3EE" font-size="12.5" font-weight="700" class="hud-mono">&gt;_</text>
-    <text x="72" y="198" fill="#E2E8F0" font-size="12.5" class="hud-sans">等不是办法，干才有希望。</text>
+    <text x="72" y="198" fill="#F8FAFC" font-size="12.5" font-weight="600" class="hud-sans">等不是办法，干才有希望。</text>
     <text x="234" y="198" fill="#64748B" font-size="12" class="hud-mono">// Shipping AI Agents &amp; Production Systems</text>
     <rect class="cursor" x="546" y="187" width="7.5" height="14" rx="1" fill="#22D3EE"/>
 
     <!-- Right Holographic Telemetry Radar -->
     <g>
       <circle cx="756" cy="146" r="76" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 5"/>
-      <circle cx="756" cy="146" r="56" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1"/>
-      <circle cx="756" cy="146" r="34" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
+      <circle cx="756" cy="146" r="56" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="756" cy="146" r="34" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1"/>
       <line x1="674" y1="146" x2="838" y2="146" stroke="#1E293B" stroke-width="1"/>
       <line x1="756" y1="64" x2="756" y2="228" stroke="#1E293B" stroke-width="1"/>
 
-      <!-- Outer Rotating Dashed Ring -->
-      <circle class="ring-cw" cx="756" cy="146" r="68" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="22 14 6 14"/>
+      <circle class="ring-cw" cx="756" cy="146" r="68" stroke="#22D3EE" stroke-opacity="0.58" stroke-width="2" stroke-dasharray="22 14 6 14"/>
+      <circle class="ring-ccw" cx="756" cy="146" r="46" stroke="#A855F7" stroke-opacity="0.62" stroke-width="2.2" stroke-dasharray="36 28 12 24"/>
 
-      <!-- Middle Counter-Rotating Violet Arc -->
-      <circle class="ring-ccw" cx="756" cy="146" r="46" stroke="#A855F7" stroke-opacity="0.65" stroke-width="2.2" stroke-dasharray="36 28 12 24"/>
-
-      <!-- Rotating Radar Sweep Wedge -->
       <g class="radar-arm">
-        <path d="M 756 146 L 756 78 A 68 68 0 0 1 818 118 Z" fill="url(#radar-sweep)"/>
-        <line x1="756" y1="146" x2="756" y2="78" stroke="#22D3EE" stroke-width="1.8" filter="url(#neon-cyan)"/>
+        <path d="M 756 146 L 756 78 A 68 68 0 0 1 818 118 Z" fill="url(#radar-sweep-dark)"/>
+        <line x1="756" y1="146" x2="756" y2="78" stroke="#22D3EE" stroke-width="1.8" filter="url(#neon-soft)"/>
       </g>
 
-      <!-- Radar Blips -->
       <circle cx="786" cy="116" r="3" fill="#22D3EE" filter="url(#neon-soft)">
         <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/>
       </circle>
@@ -223,36 +207,35 @@
         <animate attributeName="opacity" values="0.3;1;0.3" dur="1.9s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Radar Core -->
-      <circle cx="756" cy="146" r="8" fill="#0F172A" stroke="#22D3EE" stroke-width="1.6"/>
-      <circle class="online-dot" cx="756" cy="146" r="3.5" fill="#22D3EE" filter="url(#neon-cyan)"/>
+      <circle cx="756" cy="146" r="8" fill="#0B1222" stroke="#22D3EE" stroke-width="1.6"/>
+      <circle class="online-dot" cx="756" cy="146" r="3.5" fill="#22D3EE" filter="url(#neon-soft)"/>
     </g>
 
     <!-- Bottom Live Telemetry Strip (4 Metric Chips) -->
     <g transform="translate(36, 232)">
       <rect x="0" y="0" width="132" height="52" rx="10" fill="#0B1222" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
-      <line x1="12" y1="0" x2="54" y2="0" stroke="#22D3EE" stroke-width="2"/>
+      <line x1="12" y1="0" x2="54" y2="0" stroke="#22D3EE" stroke-width="2.2"/>
       <text x="14" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">CONTRIB / 1Y</text>
       <text x="14" y="41" fill="#F8FAFC" font-size="18" font-weight="700" class="hud-mono">226</text>
-      <text x="64" y="40" fill="#22D3EE" font-size="10" class="hud-mono">EVENTS</text>
+      <text x="64" y="40" fill="#22D3EE" font-size="10" font-weight="600" class="hud-mono">EVENTS</text>
 
       <rect x="144" y="0" width="132" height="52" rx="10" fill="#0B1222" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
-      <line x1="156" y1="0" x2="198" y2="0" stroke="#A855F7" stroke-width="2"/>
+      <line x1="156" y1="0" x2="198" y2="0" stroke="#A855F7" stroke-width="2.2"/>
       <text x="158" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">PUBLIC REPOS</text>
       <text x="158" y="41" fill="#F8FAFC" font-size="18" font-weight="700" class="hud-mono">24</text>
-      <text x="196" y="40" fill="#A855F7" font-size="10" class="hud-mono">ACTIVE</text>
+      <text x="196" y="40" fill="#A855F7" font-size="10" font-weight="600" class="hud-mono">ACTIVE</text>
 
       <rect x="288" y="0" width="132" height="52" rx="10" fill="#0B1222" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
-      <line x1="300" y1="0" x2="342" y2="0" stroke="#F59E0B" stroke-width="2"/>
+      <line x1="300" y1="0" x2="342" y2="0" stroke="#F59E0B" stroke-width="2.2"/>
       <text x="302" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">STARS EARNED</text>
-      <text x="302" y="41" fill="#F8FAFC" font-size="18" font-weight="700" class="hud-mono">7</text>
-      <text x="338" y="40" fill="#F59E0B" font-size="10" class="hud-mono">★ OSS</text>
+      <text x="302" y="41" fill="#F8FAFC" font-size="18" font-weight="700" class="hud-mono">8</text>
+      <text x="338" y="40" fill="#F59E0B" font-size="10" font-weight="600" class="hud-mono">★ OSS</text>
 
       <rect x="432" y="0" width="166" height="52" rx="10" fill="#0B1222" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
-      <line x1="444" y1="0" x2="494" y2="0" stroke="#10B981" stroke-width="2"/>
+      <line x1="444" y1="0" x2="494" y2="0" stroke="#10B981" stroke-width="2.2"/>
       <text x="446" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">EXPERIENCE</text>
       <text x="446" y="41" fill="#F8FAFC" font-size="16.5" font-weight="700" class="hud-mono">5+ YRS</text>
-      <text x="516" y="40" fill="#10B981" font-size="10" class="hud-mono">OPS + AI</text>
+      <text x="516" y="40" fill="#10B981" font-size="10" font-weight="600" class="hud-mono">OPS + AI</text>
     </g>
 
     <!-- HUD Corner Brackets -->
@@ -262,6 +245,5 @@
     <path d="M 866 296 L 886 296 L 886 276" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <!-- Outer Precision Border -->
   <rect x="2" y="2" width="896" height="306" rx="16" stroke="#1E293B" stroke-width="1.2"/>
 </svg>
