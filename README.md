@@ -24,13 +24,13 @@
 <br />
 
 <!-- 4. About Me (Left) + Floating Auto-Generated Stats Card (Right) -->
+### ⚡ About Me
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/3-stats.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/cards/light/3-stats.svg" />
   <img align="right" width="44%" src="./assets/cards/dark/3-stats.svg" alt="GitHub Stats" />
 </picture>
-
-### ⚡ About Me
 
 ```ts
 const junqing = {
@@ -60,9 +60,9 @@ const junqing = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,go,fastapi,nextjs,react,nodejs,tailwind,postgres,mysql,redis,mongodb,docker,kubernetes,linux,nginx,githubactions&perline=9&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,go,fastapi,nextjs,react,nodejs,tailwind,postgres,mysql,redis,mongodb,docker,kubernetes,linux,nginx,githubactions&perline=9&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,go,fastapi,nextjs,react,nodejs,tailwind,postgres,mysql,redis,mongodb,docker,kubernetes,linux,nginx,githubactions&perline=9&theme=dark" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cgo%2Cfastapi%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Cmongodb%2Cdocker%2Ckubernetes%2Clinux%2Cnginx%2Cgithubactions&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cgo%2Cfastapi%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Cmongodb%2Cdocker%2Ckubernetes%2Clinux%2Cnginx%2Cgithubactions&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cgo%2Cfastapi%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Cmongodb%2Cdocker%2Ckubernetes%2Clinux%2Cnginx%2Cgithubactions&perline=9&theme=dark" alt="Tech Stack" />
   </picture>
 </div>
 
