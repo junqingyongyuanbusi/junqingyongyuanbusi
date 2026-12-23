@@ -1,4 +1,6 @@
 .DS_Store
 .env
+dist/
 profile-summary-card-output/
 profile-3d-contrib/
+__pycache__/
