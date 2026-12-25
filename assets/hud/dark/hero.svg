@@ -147,7 +147,7 @@
     <text x="142" y="28" fill="#64748B" font-size="11" letter-spacing="1" class="hud-mono">// NODE: SHANGHAI_CN · UTC+8</text>
 
     <text x="580" y="28" fill="#475569" font-size="10.5" letter-spacing="1" class="hud-mono">HUD_v2.6</text>
-    <text x="652" y="28" fill="#64748B" font-size="10.5" letter-spacing="0.8" class="hud-mono">SYNC: 2026-12-25</text>
+    <text x="652" y="28" fill="#64748B" font-size="10.5" letter-spacing="0.8" class="hud-mono">SYNC: 2026-12-26</text>
 
     <!-- Mini Animated Signal Equalizer -->
     <g fill="#22D3EE" opacity="0.85">
