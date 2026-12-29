@@ -147,7 +147,7 @@
     <text x="142" y="28" fill="#64748B" font-size="11" letter-spacing="1" class="hud-mono">// NODE: SHANGHAI_CN · UTC+8</text>
 
     <text x="580" y="28" fill="#94A3B8" font-size="10.5" letter-spacing="1" class="hud-mono">HUD_v2.6</text>
-    <text x="652" y="28" fill="#64748B" font-size="10.5" letter-spacing="0.8" class="hud-mono">SYNC: 2026-12-29</text>
+    <text x="652" y="28" fill="#64748B" font-size="10.5" letter-spacing="0.8" class="hud-mono">SYNC: 2026-12-30</text>
 
     <!-- Mini Animated Signal Equalizer -->
     <g fill="#0284C7" opacity="0.85">
@@ -216,19 +216,19 @@
       <rect x="0" y="0" width="132" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
       <line x1="12" y1="0" x2="54" y2="0" stroke="#0284C7" stroke-width="2.2"/>
       <text x="14" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">CONTRIB / 1Y</text>
-      <text x="14" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">229</text>
+      <text x="14" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">263</text>
       <text x="64" y="40" fill="#0284C7" font-size="10" font-weight="600" class="hud-mono">EVENTS</text>
 
       <rect x="144" y="0" width="132" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
       <line x1="156" y1="0" x2="198" y2="0" stroke="#7C3AED" stroke-width="2.2"/>
       <text x="158" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">PUBLIC REPOS</text>
-      <text x="158" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">23</text>
+      <text x="158" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">22</text>
       <text x="196" y="40" fill="#7C3AED" font-size="10" font-weight="600" class="hud-mono">ACTIVE</text>
 
       <rect x="288" y="0" width="132" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
       <line x1="300" y1="0" x2="342" y2="0" stroke="#D97706" stroke-width="2.2"/>
       <text x="302" y="20" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1" class="hud-mono">STARS EARNED</text>
-      <text x="302" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">8</text>
+      <text x="302" y="41" fill="#0F172A" font-size="18" font-weight="700" class="hud-mono">6</text>
       <text x="338" y="40" fill="#D97706" font-size="10" font-weight="600" class="hud-mono">★ OSS</text>
 
       <rect x="432" y="0" width="166" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1"/>
